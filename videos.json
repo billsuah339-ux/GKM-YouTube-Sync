@@ -1,15 +1,20 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-11-29T16:14:22.280329+00:00",
-  "isLive": false,
-  "live": null,
+  "updatedAt": "2026-11-29T17:02:24.821619+00:00",
+  "isLive": true,
+  "live": {
+    "id": "Y41ZfLY9AUg",
+    "title": "G. K. M Live Sunday Service | November 29th 2026 | You Were Made For A Time Like This.",
+    "url": "https://www.youtube.com/watch?v=Y41ZfLY9AUg",
+    "thumbnail": "https://i.ytimg.com/vi/Y41ZfLY9AUg/hqdefault.jpg"
+  },
   "videos": [
     {
       "id": "Y41ZfLY9AUg",
-      "title": "G. K. M Live Friday Service | November 27th 2026 | Remain Mindful.",
+      "title": "G. K. M Live Sunday Service | November 29th 2026 | You Were Made For A Time Like This.",
       "url": "https://www.youtube.com/watch?v=Y41ZfLY9AUg",
       "thumbnail": "https://i.ytimg.com/vi/Y41ZfLY9AUg/hqdefault.jpg",
-      "publishedAt": "2026-11-29T16:10:59Z"
+      "publishedAt": "2026-11-29T16:45:21Z"
     },
     {
       "id": "xBCDgUlPrDw",
