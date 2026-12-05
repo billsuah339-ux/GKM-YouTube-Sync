@@ -1,20 +1,15 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-05T03:08:16.338520+00:00",
-  "isLive": true,
-  "live": {
-    "id": "fbmJQMJ6pW8",
-    "title": "G. K. M Live Friday Service | December 4th 2026 | There Is Gain In Following Jesus.",
-    "url": "https://www.youtube.com/watch?v=fbmJQMJ6pW8",
-    "thumbnail": "https://i.ytimg.com/vi/fbmJQMJ6pW8/hqdefault.jpg"
-  },
+  "updatedAt": "2026-12-05T04:11:58.751959+00:00",
+  "isLive": false,
+  "live": null,
   "videos": [
     {
       "id": "fbmJQMJ6pW8",
       "title": "G. K. M Live Friday Service | December 4th 2026 | There Is Gain In Following Jesus.",
       "url": "https://www.youtube.com/watch?v=fbmJQMJ6pW8",
       "thumbnail": "https://i.ytimg.com/vi/fbmJQMJ6pW8/hqdefault.jpg",
-      "publishedAt": "2026-12-05T00:59:41Z"
+      "publishedAt": "2026-12-05T03:52:52Z"
     },
     {
       "id": "wRMlLj6x_Nw",
