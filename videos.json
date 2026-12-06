@@ -1,15 +1,20 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-06T16:17:02.337321+00:00",
-  "isLive": false,
-  "live": null,
+  "updatedAt": "2026-12-06T17:14:48.120189+00:00",
+  "isLive": true,
+  "live": {
+    "id": "22LIic2JxM4",
+    "title": "G. K. M Live Sunday Service | December 6th 2026 | Trust In God&#39;s Process",
+    "url": "https://www.youtube.com/watch?v=22LIic2JxM4",
+    "thumbnail": "https://i.ytimg.com/vi/22LIic2JxM4/hqdefault.jpg"
+  },
   "videos": [
     {
       "id": "22LIic2JxM4",
       "title": "G. K. M Live Sunday Service | December 6th 2026 | Trust In God's Process",
       "url": "https://www.youtube.com/watch?v=22LIic2JxM4",
       "thumbnail": "https://i.ytimg.com/vi/22LIic2JxM4/hqdefault.jpg",
-      "publishedAt": "2026-12-06T15:53:46Z"
+      "publishedAt": "2026-12-06T16:45:01Z"
     },
     {
       "id": "fbmJQMJ6pW8",
