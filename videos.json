@@ -1,9 +1,21 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-09T23:59:51.178903+00:00",
-  "isLive": false,
-  "live": null,
+  "updatedAt": "2026-12-10T01:29:53.269473+00:00",
+  "isLive": true,
+  "live": {
+    "id": "YgOLPJxgSbw",
+    "title": "G. K. M Live Wednesday Service | December 9th 2026 | Acknowledge God",
+    "url": "https://www.youtube.com/watch?v=YgOLPJxgSbw",
+    "thumbnail": "https://i.ytimg.com/vi/YgOLPJxgSbw/hqdefault.jpg"
+  },
   "videos": [
+    {
+      "id": "YgOLPJxgSbw",
+      "title": "G. K. M Live Wednesday Service | December 9th 2026 | Acknowledge God",
+      "url": "https://www.youtube.com/watch?v=YgOLPJxgSbw",
+      "thumbnail": "https://i.ytimg.com/vi/YgOLPJxgSbw/hqdefault.jpg",
+      "publishedAt": "2026-12-10T00:59:35Z"
+    },
     {
       "id": "22LIic2JxM4",
       "title": "G. K. M Live Sunday Service | December 6th 2026 | Trust In God's Process",
