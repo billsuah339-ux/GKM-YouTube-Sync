@@ -1,20 +1,15 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-10T01:29:53.269473+00:00",
-  "isLive": true,
-  "live": {
-    "id": "YgOLPJxgSbw",
-    "title": "G. K. M Live Wednesday Service | December 9th 2026 | Acknowledge God",
-    "url": "https://www.youtube.com/watch?v=YgOLPJxgSbw",
-    "thumbnail": "https://i.ytimg.com/vi/YgOLPJxgSbw/hqdefault.jpg"
-  },
+  "updatedAt": "2026-12-10T03:19:04.753612+00:00",
+  "isLive": false,
+  "live": null,
   "videos": [
     {
       "id": "YgOLPJxgSbw",
       "title": "G. K. M Live Wednesday Service | December 9th 2026 | Acknowledge God",
       "url": "https://www.youtube.com/watch?v=YgOLPJxgSbw",
       "thumbnail": "https://i.ytimg.com/vi/YgOLPJxgSbw/hqdefault.jpg",
-      "publishedAt": "2026-12-10T00:59:35Z"
+      "publishedAt": "2026-12-10T02:40:27Z"
     },
     {
       "id": "22LIic2JxM4",
