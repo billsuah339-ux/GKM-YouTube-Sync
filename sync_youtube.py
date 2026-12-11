@@ -206,3 +206,107 @@ else:
 
 print("Videos synced:", len(videos))
 print("Live now:", live is not None)
+
+# Church announcements and events
+
+def church_documents(collection):
+    documents = []
+    token = None
+
+    while True:
+        url = (
+            f"https://firestore.googleapis.com/v1/projects/"
+            f"{PROJECT_ID}/databases/(default)/documents/"
+            f"{collection}?pageSize=100"
+        )
+
+        if token:
+            url += "&pageToken=" + urllib.parse.quote(token, safe="")
+
+        with urllib.request.urlopen(url, timeout=30) as response:
+            result = json.load(response)
+
+        documents.extend(result.get("documents", []))
+        token = result.get("nextPageToken")
+
+        if not token:
+            return documents
+
+
+for collection, topic, heading in [
+    ("Announcements", "gkm_announcements", "New Announcement"),
+    ("events", "gkm_events", "New Church Event")
+]:
+    documents = church_documents(collection)
+    state = json.loads(STATE.read_text())
+    state_key = "notified_" + collection
+
+    items = []
+
+    for document in documents:
+        fields = document.get("fields", {})
+        published = fields.get("published", {}).get("booleanValue")
+
+        if collection == "Announcements" and published is not True:
+            continue
+
+        if published is False:
+            continue
+
+        items.append(document)
+
+    if state_key not in state:
+        state[state_key] = [
+            item["name"] for item in items
+        ]
+    else:
+        seen = set(state[state_key])
+
+        for item in items:
+            if item["name"] in seen:
+                continue
+
+            fields = item.get("fields", {})
+            title = fields.get("title", {}).get(
+                "stringValue", heading
+            )
+
+            payload = {
+                "message": {
+                    "topic": topic,
+                    "notification": {
+                        "title": heading,
+                        "body": title
+                    },
+                    "data": {
+                        "category": topic
+                    },
+                    "apns": {
+                        "payload": {
+                            "aps": {"sound": "default"}
+                        }
+                    }
+                }
+            }
+
+            request = urllib.request.Request(
+                f"https://fcm.googleapis.com/v1/projects/{PROJECT_ID}/messages:send",
+                data=json.dumps(payload).encode(),
+                headers={
+                    "Authorization": f"Bearer {FCM_TOKEN}",
+                    "Content-Type": "application/json"
+                },
+                method="POST"
+            )
+
+            with urllib.request.urlopen(request, timeout=30):
+                print("Notification accepted:", topic)
+
+            seen.add(item["name"])
+            state[state_key] = sorted(seen)
+            STATE.write_text(json.dumps(state, indent=2))
+
+    STATE.write_text(json.dumps(state, indent=2))
+
+print("Church content checked")
+
