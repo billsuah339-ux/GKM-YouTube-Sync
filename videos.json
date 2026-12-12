@@ -1,15 +1,20 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-11T23:59:35.207125+00:00",
-  "isLive": false,
-  "live": null,
+  "updatedAt": "2026-12-12T01:33:42.696441+00:00",
+  "isLive": true,
+  "live": {
+    "id": "IHxb-shWwPE",
+    "title": "G. K. M Live Friday Service | December 11th 2026 | When The Kingdom Is No Longer In The Church.",
+    "url": "https://www.youtube.com/watch?v=IHxb-shWwPE",
+    "thumbnail": "https://i.ytimg.com/vi/IHxb-shWwPE/hqdefault.jpg"
+  },
   "videos": [
     {
       "id": "IHxb-shWwPE",
-      "title": "G. K. M Live Wednesday Service | December 9th 2026 | Acknowledge God",
+      "title": "G. K. M Live Friday Service | December 11th 2026 | When The Kingdom Is No Longer In The Church.",
       "url": "https://www.youtube.com/watch?v=IHxb-shWwPE",
       "thumbnail": "https://i.ytimg.com/vi/IHxb-shWwPE/hqdefault.jpg",
-      "publishedAt": "2026-12-11T02:38:38Z"
+      "publishedAt": "2026-12-12T00:59:33Z"
     },
     {
       "id": "y7VeK6lo3JQ",
