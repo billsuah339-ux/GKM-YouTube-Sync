@@ -1,20 +1,15 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-12T03:23:11.795319+00:00",
-  "isLive": true,
-  "live": {
-    "id": "IHxb-shWwPE",
-    "title": "G. K. M Live Friday Service | December 11th 2026 | When The Kingdom Is No Longer In The Church.",
-    "url": "https://www.youtube.com/watch?v=IHxb-shWwPE",
-    "thumbnail": "https://i.ytimg.com/vi/IHxb-shWwPE/hqdefault.jpg"
-  },
+  "updatedAt": "2026-12-12T04:58:09.614819+00:00",
+  "isLive": false,
+  "live": null,
   "videos": [
     {
       "id": "IHxb-shWwPE",
       "title": "G. K. M Live Friday Service | December 11th 2026 | When The Kingdom Is No Longer In The Church.",
       "url": "https://www.youtube.com/watch?v=IHxb-shWwPE",
       "thumbnail": "https://i.ytimg.com/vi/IHxb-shWwPE/hqdefault.jpg",
-      "publishedAt": "2026-12-12T00:59:33Z"
+      "publishedAt": "2026-12-12T03:53:29Z"
     },
     {
       "id": "y7VeK6lo3JQ",
