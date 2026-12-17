@@ -1,20 +1,15 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-17T02:41:30.687435+00:00",
-  "isLive": true,
-  "live": {
-    "id": "CoXujkhlai8",
-    "title": "G. K. M Live Wednesday Service | December 16th 2026 | Can You Say Goodbye When He Calls?",
-    "url": "https://www.youtube.com/watch?v=CoXujkhlai8",
-    "thumbnail": "https://i.ytimg.com/vi/CoXujkhlai8/hqdefault.jpg"
-  },
+  "updatedAt": "2026-12-17T03:35:11.236653+00:00",
+  "isLive": false,
+  "live": null,
   "videos": [
     {
       "id": "CoXujkhlai8",
       "title": "G. K. M Live Wednesday Service | December 16th 2026 | Can You Say Goodbye When He Calls?",
       "url": "https://www.youtube.com/watch?v=CoXujkhlai8",
       "thumbnail": "https://i.ytimg.com/vi/CoXujkhlai8/hqdefault.jpg",
-      "publishedAt": "2026-12-17T00:59:51Z"
+      "publishedAt": "2026-12-17T02:48:22Z"
     },
     {
       "id": "KMHDIz4K34I",
