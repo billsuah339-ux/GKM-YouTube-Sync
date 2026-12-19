@@ -1,20 +1,15 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-19T03:35:30.133147+00:00",
-  "isLive": true,
-  "live": {
-    "id": "4Txd2Sxoslw",
-    "title": "G. K. M Live Friday Service | December 18th 2026 | You Are A Defense System",
-    "url": "https://www.youtube.com/watch?v=4Txd2Sxoslw",
-    "thumbnail": "https://i.ytimg.com/vi/4Txd2Sxoslw/hqdefault.jpg"
-  },
+  "updatedAt": "2026-12-19T04:34:38.865924+00:00",
+  "isLive": false,
+  "live": null,
   "videos": [
     {
       "id": "4Txd2Sxoslw",
       "title": "G. K. M Live Friday Service | December 18th 2026 | You Are A Defense System",
       "url": "https://www.youtube.com/watch?v=4Txd2Sxoslw",
       "thumbnail": "https://i.ytimg.com/vi/4Txd2Sxoslw/hqdefault.jpg",
-      "publishedAt": "2026-12-19T00:59:53Z"
+      "publishedAt": "2026-12-19T03:37:34Z"
     },
     {
       "id": "xpIP2UrpXHk",
