@@ -1,9 +1,21 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-23T22:35:38.895929+00:00",
-  "isLive": false,
-  "live": null,
+  "updatedAt": "2026-12-24T03:03:27.826703+00:00",
+  "isLive": true,
+  "live": {
+    "id": "ntS3oIiAMns",
+    "title": "G. K. M Live Wednesday Service | December 23rd 2026 | Keep Your Lamp Burning",
+    "url": "https://www.youtube.com/watch?v=ntS3oIiAMns",
+    "thumbnail": "https://i.ytimg.com/vi/ntS3oIiAMns/hqdefault.jpg"
+  },
   "videos": [
+    {
+      "id": "ntS3oIiAMns",
+      "title": "G. K. M Live Wednesday Service | December 23rd 2026 | Keep Your Lamp Burning",
+      "url": "https://www.youtube.com/watch?v=ntS3oIiAMns",
+      "thumbnail": "https://i.ytimg.com/vi/ntS3oIiAMns/hqdefault.jpg",
+      "publishedAt": "2026-12-24T00:59:36Z"
+    },
     {
       "id": "oKE-M5Usqqk",
       "title": "G. K. M Live Sunday Service | December 20th 2026 | How Do You Keep Your Integrity?",
