@@ -1,9 +1,21 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-27T11:41:29.567246+00:00",
-  "isLive": false,
-  "live": null,
+  "updatedAt": "2026-12-27T17:54:09.235382+00:00",
+  "isLive": true,
+  "live": {
+    "id": "DAtV40PNdNs",
+    "title": "G. K. M Live Sunday Service | December 27th 2026 | The Lord Will Give You Victory Over Your Enemy.",
+    "url": "https://www.youtube.com/watch?v=DAtV40PNdNs",
+    "thumbnail": "https://i.ytimg.com/vi/DAtV40PNdNs/hqdefault.jpg"
+  },
   "videos": [
+    {
+      "id": "DAtV40PNdNs",
+      "title": "G. K. M Live Sunday Service | December 27th 2026 | The Lord Will Give You Victory Over Your Enemy.",
+      "url": "https://www.youtube.com/watch?v=DAtV40PNdNs",
+      "thumbnail": "https://i.ytimg.com/vi/DAtV40PNdNs/hqdefault.jpg",
+      "publishedAt": "2026-12-27T16:44:45Z"
+    },
     {
       "id": "ntS3oIiAMns",
       "title": "G. K. M Live Wednesday Service | December 23rd 2026 | Keep Your Lamp Burning",
