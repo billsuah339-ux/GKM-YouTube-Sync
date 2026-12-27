@@ -1,20 +1,22 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-27T17:54:09.235382+00:00",
-  "isLive": true,
-  "live": {
-    "id": "DAtV40PNdNs",
-    "title": "G. K. M Live Sunday Service | December 27th 2026 | The Lord Will Give You Victory Over Your Enemy.",
-    "url": "https://www.youtube.com/watch?v=DAtV40PNdNs",
-    "thumbnail": "https://i.ytimg.com/vi/DAtV40PNdNs/hqdefault.jpg"
-  },
+  "updatedAt": "2026-12-27T21:58:50.642568+00:00",
+  "isLive": false,
+  "live": null,
   "videos": [
     {
       "id": "DAtV40PNdNs",
       "title": "G. K. M Live Sunday Service | December 27th 2026 | The Lord Will Give You Victory Over Your Enemy.",
       "url": "https://www.youtube.com/watch?v=DAtV40PNdNs",
       "thumbnail": "https://i.ytimg.com/vi/DAtV40PNdNs/hqdefault.jpg",
-      "publishedAt": "2026-12-27T16:44:45Z"
+      "publishedAt": "2026-12-27T20:38:10Z"
+    },
+    {
+      "id": "Iylyn88AuEk",
+      "title": "12/20/26| How Do You Keep Your Integrity? | Prophetess Victoria Toure",
+      "url": "https://www.youtube.com/watch?v=Iylyn88AuEk",
+      "thumbnail": "https://i.ytimg.com/vi/Iylyn88AuEk/hqdefault.jpg",
+      "publishedAt": "2026-12-27T19:15:46Z"
     },
     {
       "id": "ntS3oIiAMns",
