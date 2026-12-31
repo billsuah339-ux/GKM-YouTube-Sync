@@ -1,9 +1,21 @@
 {
   "channelId": "UC22QeXqlLbObRMgGRxE_QBw",
-  "updatedAt": "2026-12-30T22:23:14.650446+00:00",
-  "isLive": false,
-  "live": null,
+  "updatedAt": "2026-12-31T02:57:17.160202+00:00",
+  "isLive": true,
+  "live": {
+    "id": "rTCrmRIcHrU",
+    "title": "G. K. M Live Wednesday Service | December 30th 2026 | I Am Grateful.",
+    "url": "https://www.youtube.com/watch?v=rTCrmRIcHrU",
+    "thumbnail": "https://i.ytimg.com/vi/rTCrmRIcHrU/hqdefault.jpg"
+  },
   "videos": [
+    {
+      "id": "rTCrmRIcHrU",
+      "title": "G. K. M Live Wednesday Service | December 30th 2026 | I Am Grateful.",
+      "url": "https://www.youtube.com/watch?v=rTCrmRIcHrU",
+      "thumbnail": "https://i.ytimg.com/vi/rTCrmRIcHrU/hqdefault.jpg",
+      "publishedAt": "2026-12-31T00:59:20Z"
+    },
     {
       "id": "DAtV40PNdNs",
       "title": "G. K. M Live Sunday Service | December 27th 2026 | The Lord Will Give You Victory Over Your Enemy.",
